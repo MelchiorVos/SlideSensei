@@ -1,8 +1,8 @@
-# Tutor
+# SlideSensei
 
 Automatically turn lecture slides into AI-explained Notion pages.
 
-Drop a PDF, pick a course, and Tutor processes every slide through OpenAI, generates structured explanations with proper math formatting, then pushes everything to Notion — complete with a lecture summary and practice exam questions.
+Drop a PDF, pick a course, and SlideSensei processes every slide through OpenAI, generates structured explanations with proper math formatting, then pushes everything to Notion — complete with a lecture summary and practice exam questions.
 
 **Example output (Notion page):**
 - Reinforcement Learning — Lecture 2: https://www.notion.so/Lecture-2-2ff9e9b4f80d81b1a9afc7df1d264d01?source=copy_link
@@ -25,7 +25,7 @@ Drop a PDF, pick a course, and Tutor processes every slide through OpenAI, gener
    - For each included slide: the image is uploaded to Notion while the model generates a **reasoning-first** explanation (focused on concepts + intuition)
    - Excluded slides are still uploaded so the Notion page stays a complete source of truth (but without AI explanation)
    - Explanations are **structured** and math is rendered as **Notion equations** (KaTeX-compatible LaTeX)
-6. **Result** — Tutor creates a new Notion page under your course with every slide image + explanation, then appends a **lecture summary** and **practice questions**
+6. **Result** — SlideSensei creates a new Notion page under your course with every slide image + explanation, then appends a **lecture summary** and **practice questions**
 
 ## Setup
 
@@ -40,7 +40,7 @@ Drop a PDF, pick a course, and Tutor processes every slide through OpenAI, gener
 For more detail, see the official guide: https://developers.notion.com/guides/get-started/create-a-notion-integration#getting-started
 
 1. Go to [notion.so/profile/integrations](https://www.notion.so/profile/integrations) and click **New integration**
-2. Give it a name (e.g. "UniTutor"), select your workspace, and save
+2. Give it a name (e.g. "SlideSensei"), select your workspace, and save
 3. You'll need the **Internal Integration Secret** later — this is the API key you'll put in your `.env` as `NOTION_API_KEY`
 
 
@@ -52,8 +52,8 @@ For more detail, see the official guide: https://developers.notion.com/guides/ge
 ### Install
 
 ```bash
-git clone https://github.com/MelchiorVos/LectureNotesAI.git
-cd Tutor
+git clone https://github.com/MelchiorVos/SlideSensei.git
+cd SlideSensei
 pip install -r requirements.txt
 ```
 
@@ -90,7 +90,7 @@ python main.py
 ## Project Structure
 
 ```
-Tutor/
+SlideSensei/
 ├── main.py                  # Entry point
 ├── requirements.txt
 ├── prompts/
